@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#E8EEE2" />
+    <title>La Virola · Mates artesanales grabados con tu nombre</title>
+    <meta name="description" content="Mates de calabaza, cuero y madera, curados y grabados con láser en La Plata. Diseñá el tuyo en 3D y pedilo por WhatsApp. Envíos a todo el país." />
+    <meta property="og:title" content="La Virola · Tu mate, con tu nombre" />
+    <meta property="og:description" content="Diseñá tu mate en 3D: forma, material, virola y tu nombre grabado con láser." />
+    <!-- Tipografías propias (ver @font-face en src/styles.css): se adelantan las que pide el cargador -->
+    <link rel="preload" href="/fonts/fraunces-latin-full-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/great-vibes-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/models/mate.glb" as="fetch" type="model/gltf-binary" crossorigin />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
